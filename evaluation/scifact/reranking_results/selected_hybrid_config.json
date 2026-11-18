@@ -1,0 +1,38 @@
+{
+  "selected_method": "hybrid_0.7_0.3",
+  "selection_split": "train",
+  "selection_stage": "reranked",
+  "selection_priority": [
+    "MRR",
+    "nDCG@10",
+    "MAP@100"
+  ],
+  "selected_metrics": {
+    "MRR": 0.709039,
+    "MAP@100": 0.696051,
+    "Precision@1": 0.624227,
+    "Recall@1": 0.597899,
+    "HitRate@1": 0.624227,
+    "nDCG@1": 0.624227,
+    "Precision@3": 0.2637,
+    "Recall@3": 0.73562,
+    "HitRate@3": 0.763906,
+    "nDCG@3": 0.68852,
+    "Precision@5": 0.173548,
+    "Recall@5": 0.786382,
+    "HitRate@5": 0.809642,
+    "nDCG@5": 0.710889,
+    "Precision@10": 0.095426,
+    "Recall@10": 0.855295,
+    "HitRate@10": 0.875155,
+    "nDCG@10": 0.734052,
+    "Precision@50": 0.021582,
+    "Recall@50": 0.950927,
+    "HitRate@50": 0.954265,
+    "nDCG@50": 0.757262,
+    "Precision@100": 0.011063,
+    "Recall@100": 0.972394,
+    "HitRate@100": 0.974042,
+    "nDCG@100": 0.761011
+  }
+}

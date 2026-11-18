@@ -1,0 +1,13 @@
+{
+  "dataset_name": "Custom PDF retrieval evaluation",
+  "source_document": "your_document.pdf",
+  "questions": [
+    {
+      "id": "Q01",
+      "question": "Replace with a question answerable from your indexed PDF.",
+      "relevant_chunk_ids": [
+        0
+      ]
+    }
+  ]
+}

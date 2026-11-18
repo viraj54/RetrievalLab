@@ -1,0 +1,40 @@
+{
+  "embedding_model": "BAAI/bge-base-en-v1.5",
+  "reranker_model": "BAAI/bge-reranker-base",
+  "top_unique_parent_documents_per_retriever": 100,
+  "checkpointing": "after every completed query; resumable per split",
+  "rrf_constant": 60,
+  "dense_weights_tested_on_train": [
+    0.7,
+    0.8,
+    0.9
+  ],
+  "bm25_weights_tested_on_train": [
+    0.3,
+    0.2,
+    0.1
+  ],
+  "selected_hybrid": "hybrid_0.7_0.3",
+  "selection_split": "train",
+  "selection_metric_priority": [
+    "MRR",
+    "nDCG@10",
+    "MAP@100"
+  ],
+  "reranker_max_length": 512,
+  "reranker_batch_size": 16,
+  "evaluation_cutoffs": [
+    1,
+    3,
+    5,
+    10,
+    50,
+    100
+  ],
+  "evaluation_unit": "SciFact parent document ID",
+  "reranker_input": "complete parent-document title + abstract",
+  "retrieval_aggregation": "maximum passage retrieval score per parent document",
+  "hybrid_fusion": "weighted reciprocal rank fusion",
+  "indexing_or_document_processing_performed": false,
+  "test_weight_selection_performed": false
+}

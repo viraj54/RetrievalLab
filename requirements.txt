@@ -1,0 +1,9 @@
+# Core PDF ingestion, retrieval and Gemini answer generation.
+# Direct dependencies only; pip resolves their transitive dependencies.
+PyMuPDF>=1.24,<2
+numpy>=1.26,<3
+faiss-cpu>=1.8,<2
+sentence-transformers>=3,<7
+rank-bm25==0.2.2
+python-dotenv>=1,<2
+google-genai>=1,<4
